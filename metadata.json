@@ -1,0 +1,6 @@
+{
+  "name": "Debdas Construction",
+  "description": "Offline-first worker, attendance, wage, payment, and reporting manager for DEBDAS BUILDING AND CONSTRUCTION with Bengali and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
